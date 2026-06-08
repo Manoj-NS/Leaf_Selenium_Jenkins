@@ -1,0 +1,157 @@
+01:17:46.028 [TestNG-tests-1] DEBUG org.apache.hc.client5.http.wire - http-outgoing-0 << "[0xffffffbb][0xffffff98][0x10]Z[0xffffffd4][0xffffffbc][0xffffffc6][0xffffffd9]`[0xffffffc9]7>[0x9][0x1c]yf[0xffffffe7][0xf]N[0xffffffd3][0xffffffba][0xffffff92][0xfffffff0][0x15]>^%-[0xffffff95]'[0xffffffea]S[0xb]:[0xffffffb4][0xffffffa7][0x15]5[0xffffff96]Sk)=]l[0xffffff85]T[0xfffffffe][0xffffffd4][0xffffff95][0xfffffff4]T[0xffffff9b]-[0xffffffce]$[0xffffffaa]t;[0xffffffac][0xffffffa4]'/([0xffffffdf][0x12][0xffffff92]-%[0xfffffffe]7[0xffffffdf][0xffffffae]/[0xfffffff0][0xffffffd4]in[0xffffff87][0xffffffe3][0xf]u[0xfffffff3][0xffffff94][0x7][0xffffff9c][0xffffffea]i[0x5][0xffffffe0]<[0xffffffba][0xffffffb0]#%[0xffffffaf][0xffffffae][0xffffffa8])[0xffffffe9][0x5]Q/[0xffffffc0][0xc]Y[0xffffffc8]#[0xffffffdb][0xfffffff0]L,[0xffffff8b][0xffffff83]G[0xffffffd0][0xffffffa2][0xffffffd0][0xffffffd1]N*[0xfffffff0]?l[0x1d]d@[0xffffffbe][0x15][0x0][0x0]"
+01:17:46.082 [TestNG-tests-1] DEBUG org.apache.hc.client5.http.impl.classic.InternalHttpClient - ep-0000000001 releasing valid endpoint
+01:17:46.082 [TestNG-tests-1] DEBUG org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager - ep-0000000001 releasing endpoint
+01:17:46.083 [TestNG-tests-1] DEBUG org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager - ep-0000000001 connection http-outgoing-0 can be kept alive for 3 MINUTES
+01:17:46.084 [TestNG-tests-1] DEBUG org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager - ep-0000000001 connection released [route: {s}->https://raw.githubusercontent.com:443][total available: 1; route allocated: 1 of 5; total allocated: 1 of 25]
+01:17:46.085 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.versions.VersionDetector - Detecting chrome version using online commands.properties
+01:17:46.091 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.versions.Shell - Running command on the shell: [powershell.exe, -Command, (Get-Item "${env:PROGRAMFILES}\Google\Chrome\Application\chrome.exe").VersionInfo.ProductVersion]
+01:18:27.556 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.versions.Shell - Result: 148.0.7778.218
+01:18:27.562 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Resolution chrome148=148.0.7778.178 in cache (valid until 19:50:18 09/06/2026 IST)
+01:18:27.562 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+01:18:27.568 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Storing resolution chrome=148 in cache (valid until 02:18:27 09/06/2026 IST)
+01:18:27.737 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.WebDriverManager - Driver chromedriver 148.0.7778.178 found in cache
+01:18:27.740 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\ADMIN\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+01:20:51.742 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\loginTest.xml"
+01:20:52.154 [main] INFO  org.testng.internal.Utils - [TestRunner] Running the tests in 'Login Test' with parallel mode:tests
+01:20:52.160 [main] INFO  org.testng.internal.Utils - [RunInfo] Adding method selector: org.testng.internal.XmlMethodSelector@4ed5eb72 priority: 10
+01:20:52.259 [main] INFO  org.testng.internal.Utils - [TestClass] Creating TestClass for [ClassImpl class=leaf_test.LoginPageTest]
+01:20:52.342 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+01:20:52.408 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 61 ms.
+01:20:52.411 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.415 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.415 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.417 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.417 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.419 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.419 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.420 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.420 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.421 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.421 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.423 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.423 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.429 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.452 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 22 ms.
+01:20:52.455 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.456 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+01:20:52.486 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+01:20:52.486 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.487 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.487 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.488 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.492 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.492 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.493 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:20:52.494 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:20:52.511 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\loginTest.xml
+
+01:20:52.557 [main] INFO  org.testng.internal.Utils - [Invoker 913065088] Invoking @BeforeSuite BaseClass.startReport()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.606 [main] INFO  org.testng.internal.Utils - [SuiteRunner] Created 1 TestRunners
+01:20:52.611 [main] INFO  org.testng.internal.Utils - [ThreadUtil] Starting executor timeOut:2147483647ms workers:1 threadPoolSize:3
+01:20:52.666 [TestNG-tests-1] INFO  org.testng.internal.Utils - [TestRunner] Running test Login Test on 1  classes,  included groups:[] excluded groups:[]
+01:20:52.668 [TestNG-tests-1] INFO  org.testng.TestClass - ===== Test class
+leaf_test.LoginPageTest
+01:20:52.669 [TestNG-tests-1] INFO  org.testng.TestClass -   @BeforeMethod BaseClass.browserSetup(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.669 [TestNG-tests-1] INFO  org.testng.TestClass -   @BeforeMethod LoginPageTest.pageSetup()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.670 [TestNG-tests-1] INFO  org.testng.TestClass -     @Test LoginPageTest.verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.671 [TestNG-tests-1] INFO  org.testng.TestClass -   @AfterMethod BaseClass.tearDown()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.671 [TestNG-tests-1] INFO  org.testng.TestClass - ======
+01:20:52.690 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+01:20:52.795 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @BeforeMethod BaseClass.browserSetup(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:20:52.905 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.WebDriverManager - Using WebDriverManager 6.0.0
+01:20:54.808 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Resolution chrome=148 in cache (valid until 02:18:27 09/06/2026 IST)
+01:20:54.813 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Resolution chrome148=148.0.7778.178 in cache (valid until 19:50:18 09/06/2026 IST)
+01:20:54.815 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+01:20:54.949 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.WebDriverManager - Driver chromedriver 148.0.7778.178 found in cache
+01:20:54.954 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\ADMIN\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+01:21:59.261 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @BeforeMethod LoginPageTest.pageSetup()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:21:59.916 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking leaf_test.LoginPageTest.verifyLogin
+01:22:05.089 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @AfterMethod BaseClass.tearDown()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:22:06.867 [TestNG-tests-1] INFO  org.testng.internal.Utils - [[Utils]] Attempting to create C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite\Login Test.xml
+01:22:06.868 [TestNG-tests-1] INFO  org.testng.internal.Utils - [[Utils]]   Directory C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite exists: true
+01:22:06.871 [TestNG-tests-1] INFO  org.testng.internal.Utils - Creating C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite\Login Test.xml
+01:22:06.967 [main] INFO  org.testng.internal.Utils - [Invoker 913065088] Invoking @AfterSuite BaseClass.endReport()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:22:07.610 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@625abb97: 632 ms
+01:22:07.615 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@40f70521: 4 ms
+01:22:07.661 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1e7aa82b: 46 ms
+01:22:07.683 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@13cf7d52: 21 ms
+01:22:07.730 [main] INFO  org.testng.internal.Utils - [[Utils]] Attempting to create C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports\TEST-leaf_test.LoginPageTest.xml
+01:22:07.731 [main] INFO  org.testng.internal.Utils - [[Utils]]   Directory C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports exists: true
+01:22:07.732 [main] INFO  org.testng.internal.Utils - Creating C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports\TEST-leaf_test.LoginPageTest.xml
+01:22:07.732 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3e10dc6: 48 ms
+01:22:07.733 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@7e22550a: 0 ms
+01:25:35.121 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\loginTest.xml"
+01:25:35.556 [main] INFO  org.testng.internal.Utils - [TestRunner] Running the tests in 'Login Test' with parallel mode:tests
+01:25:35.560 [main] INFO  org.testng.internal.Utils - [RunInfo] Adding method selector: org.testng.internal.XmlMethodSelector@4ed5eb72 priority: 10
+01:25:35.688 [main] INFO  org.testng.internal.Utils - [TestClass] Creating TestClass for [ClassImpl class=leaf_test.LoginPageTest]
+01:25:35.762 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+01:25:35.787 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 21 ms.
+01:25:35.791 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.792 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.795 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.796 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.797 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.798 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.800 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.800 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.802 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.802 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.803 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.804 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.805 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.805 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.813 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.839 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 25 ms.
+01:25:35.843 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.844 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.851 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+01:25:35.851 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.852 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.852 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.853 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.854 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.857 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+01:25:35.857 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.858 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+01:25:35.858 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+01:25:35.874 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\loginTest.xml
+
+01:25:35.897 [main] INFO  org.testng.internal.Utils - [Invoker 913065088] Invoking @BeforeSuite BaseClass.startReport()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:35.912 [main] INFO  org.testng.internal.Utils - [SuiteRunner] Created 1 TestRunners
+01:25:35.918 [main] INFO  org.testng.internal.Utils - [ThreadUtil] Starting executor timeOut:2147483647ms workers:1 threadPoolSize:3
+01:25:35.930 [TestNG-tests-1] INFO  org.testng.internal.Utils - [TestRunner] Running test Login Test on 1  classes,  included groups:[] excluded groups:[]
+01:25:35.931 [TestNG-tests-1] INFO  org.testng.TestClass - ===== Test class
+leaf_test.LoginPageTest
+01:25:35.931 [TestNG-tests-1] INFO  org.testng.TestClass -   @BeforeMethod BaseClass.browserSetup(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:35.932 [TestNG-tests-1] INFO  org.testng.TestClass -   @BeforeMethod LoginPageTest.pageSetup()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:35.932 [TestNG-tests-1] INFO  org.testng.TestClass -     @Test LoginPageTest.verifyLogin(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:35.932 [TestNG-tests-1] INFO  org.testng.TestClass -   @AfterMethod BaseClass.tearDown()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:35.933 [TestNG-tests-1] INFO  org.testng.TestClass - ======
+01:25:35.945 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+01:25:35.995 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @BeforeMethod BaseClass.browserSetup(java.lang.String,java.lang.String)[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:25:36.039 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.WebDriverManager - Using WebDriverManager 6.0.0
+01:25:41.739 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Resolution chrome=148 in cache (valid until 02:18:27 09/06/2026 IST)
+01:25:41.742 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache - Resolution chrome148=148.0.7778.178 in cache (valid until 19:50:18 09/06/2026 IST)
+01:25:41.744 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+01:25:41.820 [TestNG-tests-1] DEBUG io.github.bonigarcia.wdm.WebDriverManager - Driver chromedriver 148.0.7778.178 found in cache
+01:25:41.823 [TestNG-tests-1] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\ADMIN\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
+01:26:20.976 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @BeforeMethod LoginPageTest.pageSetup()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:26:21.384 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking leaf_test.LoginPageTest.verifyLogin
+01:26:24.307 [TestNG-tests-1] INFO  org.testng.internal.Utils - [Invoker 1591916281] Invoking @AfterMethod BaseClass.tearDown()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:26:26.339 [TestNG-tests-1] INFO  org.testng.internal.Utils - [[Utils]] Attempting to create C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite\Login Test.xml
+01:26:26.341 [TestNG-tests-1] INFO  org.testng.internal.Utils - [[Utils]]   Directory C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite exists: true
+01:26:26.344 [TestNG-tests-1] INFO  org.testng.internal.Utils - Creating C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\Login Suite\Login Test.xml
+01:26:26.384 [main] INFO  org.testng.internal.Utils - [Invoker 913065088] Invoking @AfterSuite BaseClass.endReport()[pri:0, instance:leaf_test.LoginPageTest@5669c5fb]
+01:26:26.917 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@625abb97: 521 ms
+01:26:26.919 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@40f70521: 2 ms
+01:26:27.020 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1e7aa82b: 101 ms
+01:26:27.050 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@13cf7d52: 29 ms
+01:26:27.055 [main] INFO  org.testng.internal.Utils - [[Utils]] Attempting to create C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports\TEST-leaf_test.LoginPageTest.xml
+01:26:27.056 [main] INFO  org.testng.internal.Utils - [[Utils]]   Directory C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports exists: true
+01:26:27.056 [main] INFO  org.testng.internal.Utils - Creating C:\Users\ADMIN\eclipse-workspace\Leaf_Automation\test-output\junitreports\TEST-leaf_test.LoginPageTest.xml
+01:26:27.057 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3e10dc6: 6 ms
+01:26:27.057 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@7e22550a: 0 ms
