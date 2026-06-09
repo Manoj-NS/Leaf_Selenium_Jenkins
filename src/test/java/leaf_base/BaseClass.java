@@ -6,6 +6,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterSuite;
@@ -14,6 +15,7 @@ import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Parameters;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import leaf_utilities.ExtentManager;
 
 public class BaseClass {
 	public static WebDriver driver;
@@ -22,16 +24,23 @@ public class BaseClass {
 	@BeforeSuite
 	public void startReport() {
 		
+		ExtentManager.setupReport();
+		
 	}
 	
 	@Parameters({"browser", "url"})
 	@BeforeMethod
 	public void browserSetup(String browser, String url) {
-		
 	
 		if(browser.equalsIgnoreCase("chrome")) {
 			WebDriverManager.chromedriver().setup();
+/*			
+			ChromeOptions options=new ChromeOptions();  //for headless mode(no browser launch)
+			options.addArguments("--headless=new");
+			driver=new ChromeDriver(options);
+*/			
 			driver=new ChromeDriver();
+			
 		}else if(browser.equalsIgnoreCase("edge")) {
 			WebDriverManager.edgedriver().setup();
 			driver=new EdgeDriver();
@@ -39,25 +48,27 @@ public class BaseClass {
 		}else {
 			throw new RuntimeException("Browser Not Supported");
 		}
+		logger.info("Launched Browser: "+ browser);
 		
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(20));
 		
 		driver.get(url);
-		
+		logger.info("Navigated to URL: "+url);
 	}
 	
 	@AfterMethod
 	public void tearDown() {
 		if(driver!=null) {
 			driver.quit();
+			logger.info("Browser closed");
 		}
 	}
 	
 	@AfterSuite
 	public void endReport() {
-		
+		ExtentManager.tearDownReport();
 	}
 	
 
