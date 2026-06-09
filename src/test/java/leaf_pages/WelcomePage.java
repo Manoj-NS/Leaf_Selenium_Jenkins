@@ -1,17 +1,22 @@
 package leaf_pages;
 
+import java.time.Duration;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class WelcomePage {
 	
 	WebDriver driver;
+	WebDriverWait wait;
 	
 //Constructor	
 	public WelcomePage(WebDriver driver) {
 		this.driver=driver;
+		this.wait=new WebDriverWait(driver, Duration.ofSeconds(15));
 		PageFactory.initElements(driver, this);
 	}
 	
@@ -32,12 +37,11 @@ public class WelcomePage {
 		return link.isDisplayed();
 	}
 	
-	public void clickLink() {
+	public HomePage clickLink() {
 		link.click();
-	}
-	
-	public boolean  verifyWelcomePage() {
-		return logoutButton() && crmsfaLink();
+		
+		return new HomePage(driver);
+		
 	}
 
 }

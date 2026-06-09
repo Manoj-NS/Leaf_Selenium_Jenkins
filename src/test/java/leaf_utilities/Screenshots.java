@@ -18,7 +18,7 @@ public class Screenshots {
 		File src=ts.getScreenshotAs(OutputType.FILE);
 		
 		String timeStamp=new SimpleDateFormat("yyyyMMddHHmmss").format(new Date());
-		String path="./screenshots"+fileName+"_"+timeStamp+".jpeg";
+		String path="./screenshots/"+fileName+"_"+timeStamp+".jpeg";
 		
 		File dest=new File(path);
 		FileUtils.copyFile(src, dest);
